@@ -1,0 +1,42 @@
+# ── Ebook / LaTeX (local only, never published) ─────────────────────────────
+ebook/
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.Python
+
+# ── Streamlit ─────────────────────────────────────────────────────────────────
+.streamlit/
+
+# ── Playwright / test artefacts ───────────────────────────────────────────────
+test-results/
+playwright-report/
+screenshots/
+
+# ── LangGraph SQLite checkpoints ─────────────────────────────────────────────
+*.db
+*.db-shm
+*.db-wal
+
+# ── OS / editor noise ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+
+# ── Secrets ──────────────────────────────────────────────────────────────────
+.env
+.env.*
+*.key
