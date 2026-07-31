@@ -4,6 +4,8 @@
 - Check out the ebook: https://shop.beacons.ai/aiengineeringinsider/38c3369e-d658-4e41-b9c7-49e130874aa6
 - Preview:[ https://drive.google.com/drive/u/0/folders/1n6Nfub0fKuL8kQSeD87_fZ1yZ8l9aLPL](https://drive.google.com/file/d/11l-gSEs3yJJnN0jUxvVS9uUtWa8-U7za/view?usp=sharing)
 
+<img width="1241" height="1754" alt="main-1-27_page-0001" src="https://github.com/user-attachments/assets/ca896951-697b-4a7a-98fc-7491328ec917" />
+
 > **Author** · Lamhot Siagian & AI Engineering Insider  
 > **Models** · llama3.2:1b · nomic-embed-text via [Ollama](https://ollama.com) — zero API keys required  
 > **Python** · 3.11+  
